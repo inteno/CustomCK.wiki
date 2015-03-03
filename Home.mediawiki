@@ -8,6 +8,7 @@ We took the CKEditor medialibrary plugin from LuDC.CKEditor and the basic struct
 
 The configuration is different. It is simpler for a developer to adapt the CKEditor completly on the needs of a customer.
 
+=== Configuration ===
 The whole configuration is stored in a single string. The configuration string will be injected into the curly brackets of the second parameter: 
 <code>
 CKEDITOR.replace("Body_Text", {CONFIGURATN_STRING});
@@ -15,5 +16,6 @@ CKEDITOR.replace("Body_Text", {CONFIGURATN_STRING});
 
 You can directly use the CKEditor page to lookup configurations: http://docs.ckeditor.com/#!/api/CKEDITOR.config
 
-
+=== CKEditor Build Customization ===
 The CKEditor build is already customized. I highly encourage you to modify the existing build here according to your own needs: http://ckeditor.com/builder/d120567ef72c9c57f16520d3cb093689
+
