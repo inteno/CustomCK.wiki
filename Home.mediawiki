@@ -14,3 +14,6 @@ CKEDITOR.replace("Body_Text", {CONFIGURATN_STRING});
 </code>
 
 You can directly use the CKEditor page to lookup configurations: http://docs.ckeditor.com/#!/api/CKEDITOR.config
+
+
+The CKEditor build is already customized. I highly encourage you to modify the existing build here according to your own needs: http://ckeditor.com/builder/d120567ef72c9c57f16520d3cb093689
