@@ -21,6 +21,5 @@ The CKEditor build is already customized. I highly encourage you to modify the e
 The module includes two folders:
 # ckeditor - optimized build
 # cksource - just for reference
-
-
+==== Replace the ckeditor Folder ====
 In order to replace the CKEditor build you just need to keep the medialibrary plugin from ckeditor/plugins/medialibrary. Beside from that medialibrary plugin there is nothing special about the ckeditor folder.
