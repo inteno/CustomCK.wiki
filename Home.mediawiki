@@ -1,1 +1,8 @@
 == CustomCK Module for Orchard CMS ==
+
+This module is based on http://gallery.orchardproject.net/List/Modules/Orchard.Module.LuDC.CKEditor.
+We took the CKEditor medialibrary plugin from LuDC.CKEditor and the basic structure of the module.
+
+The configuration is different. It is simpler for a developer to adapt the CKEditor completly on the needs of a customer.
+
+The whole configuration is stored in a single string. The configuration string will be injected into the curly brackets of the second parameter: CKEDITOR.replace("Body_Text", {CONFIGURATN_STRING});
