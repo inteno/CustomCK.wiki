@@ -31,6 +31,8 @@ The default TinyMCE plugin which is the default in Orchard 1.8.1 had this issues
 # No configuration available in the settings page
 # When we copied from one TinyMCE instance to another instance, the produced HTML code was bad (some additional font styles were injected)
 
+[[https://github.com/inteno/WikiImages/blob/master/tinymce2.png]]
+
 Maybe this issue will be addressed in newer version. But anyway some people prefer CKEditor over TinyMCE. 
 
 === CKEditor Content Filter ===
