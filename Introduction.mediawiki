@@ -43,4 +43,8 @@ If you want to allow "extra" HTML code, there is still a easy way to enable it g
 
 === Complete Custom Configuration of CKEditor ===
 
-The configuration is different. It is simpler for a developer to adapt the CKEditor completely on the needs of a customer. The LuDCK.CKEditor basically offers a configuration for the toolbar and a few other options. CustomCK loads the whole configuration from a string. This string can contain anything CKEditor allows to define. CKEditor version independent: The configuration string is a consistent configuration method also for future CKEditor releases. You can adapt the configuration string with the help of the CKEditor configuration on your own.
+The configuration in CustomCK is different is different from LuDCK.CKEditor:
+
+It is simpler for a developer to adapt the CKEditor completely on the needs of a customer. The LuDCK.CKEditor basically offers a configuration for the toolbar and a few other options. 
+
+CustomCK loads the whole configuration from a single string. This string can contain any apramet that CKEditor allows to define. It is independent from the CKEditor version: The configuration string is a consistent configuration method for all CKEditor version. You can adapt the configuration string with the help of the CKEditor configuration on your own to new CKEditor versions.
