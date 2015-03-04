@@ -1,5 +1,5 @@
 
-[[Image:https://github.com/inteno/WikiImages/blob/master/CustomCK/customckview1.png]]
+[[https://github.com/inteno/WikiImages/blob/master/CustomCK/customckview1.png]]
 
 === Introduction ===
 
