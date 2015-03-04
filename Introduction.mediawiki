@@ -21,6 +21,7 @@ This is the default behaviour when you configure nothing. We recommend to rely o
 But you will get to a point were you have to allow things that occur in HTML code for which your CKEditor build has no rule that allows it. In consequence it gets filtered accidentally, from your perspective. 
 In order to avoid this unwanted behaviour you may use the extraAllowedContent configuration paramter. 
 === More Information ===
+# extraAllowedContent: http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-extraAllowedContent
 # Advanced Content Filter (ACF): http://docs.ckeditor.com/#!/guide/dev_acf
 # CKEditor Development Docs: http://docs.ckeditor.com/#!/guide/dev_configuration
 
