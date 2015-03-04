@@ -12,9 +12,15 @@ The default TinyMCE plugin which is the default in Orchard 1.8.1 had this issues
 # No configuration available in the settings page
 # When we copy from one TinyMCE instance to another instance the produced html code was bad (some additional font styles were injected)
 
-Recent versions of CKEditor have a very sophisticated content filtering approach.
+Maybe this issue will be addressed in newer version. But anyway some people prefer CKEditor over TinyMCE. 
 
+=== CKEditor Content Filter ===
+Recent versions of CKEditor have a very sophisticated content filtering approach. It is called "Advanced Content Filter". Basically it says: Nothing is allowed, except what can be configured trough the editor anyway. So this means all plugins have their own rules in terms of what they allow. By adding more plugins more things will be allowed. By removing a plugin, html code that corresponds to the rules set by those plugins gets also filtered.
+This is actually the default behaviour when you configure nothing. We recommend to rely on this default behaviour. 
 
+You will get to a point were you have to allow things that occur in HTML code for which your CKEditor build has no rule that allows it (so it gets accidentally filtered). So you can use extraAllowedContent configuration parameter in order to unlock these 
+
+# Advanced Content Filter (ACF): http://docs.ckeditor.com/#!/guide/dev_acf
 === Complete Custom Configuration of CKEditor ===
 
 The configuration is different. It is simpler for a developer to adapt the CKEditor completely on the needs of a customer. The LuDCK.CKEditor basically offers a configuration for the toolbar and a few other options. CustomCK loads the whole configuration from a string. This string can contain anything CKEditor allows to define. CKEditor version independent: The configuration string is a consistent configuration method also for future CKEditor releases. You can adapt the configuration string with the help of the CKEditor configuration on your own.
