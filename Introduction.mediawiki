@@ -62,6 +62,6 @@ The configuration in CustomCK is different is different from LuDCK.CKEditor:
 
 It is simpler for a developer to adapt the CKEditor completely on the needs of a customer. The LuDCK.CKEditor basically offers a configuration for the toolbar and a few other options. 
 
-CustomCK loads the whole configuration from a single string. This string can contain any parameter that CKEditor allows to define. It is independent from the CKEditor version: The configuration string is a consistent configuration method for all CKEditor version. You can adapt the configuration string with the help of the CKEditor configuration on your own to new CKEditor versions.
+CustomCK loads the whole configuration from a single string. This string can contain any parameter that CKEditor allows to define. It is independent from the CKEditor version: The configuration string is a consistent configuration method for all CKEditor versions. 
 
 [[CKEditor Configuration String]]
