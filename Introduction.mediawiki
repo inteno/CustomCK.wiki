@@ -1,3 +1,6 @@
+
+[[File:https://github.com/inteno/WikiImages/blob/master/CustomCK/customckview1.png]]
+
 === Introduction ===
 
 This module is based on LUDC.CKEditor (http://gallery.orchardproject.net/List/Modules/Orchard.Module.LuDC.CKEditor).
