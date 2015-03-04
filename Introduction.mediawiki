@@ -6,7 +6,7 @@ We took the CKEditor medialibrary plugin from LuDC.CKEditor and the basic struct
 
 === Yet Another CKEditor Module for Orchard CMS? ===
 
-There was more than one Orchard CMS module providing CKEditor support in the past. Unfortunately non of them is actively maintained. This is why we decided to create a very simple module and host it on GitHub. We hope that we get contributions by the community. Trough its simplicity the maintenance should be easier. In addition we do not actively manage the configuration parameters of CKEditor itself. Instead we let the developer/administrator define the configuration completely as a JavaScript object. So you are free to use another version of CKEditor just by replacing a folder and then adapt the configuration string on your own needs according to the official CKEditor documentation.
+There was more than one Orchard CMS module providing CKEditor support in the past. Unfortunately non of them is actively maintained. This is why we decided to create a very simple module and host it on GitHub. We hope that we get contributions by the community. Trough its simplicity, the maintenance should be easier. In addition we do not actively manage the configuration parameters of CKEditor itself. Instead we let the developer/administrator define the configuration completely as a JavaScript object. So you are free to use another version of CKEditor just by replacing a folder and then adapt the configuration string on your own needs according to the official CKEditor documentation.
 
 The TinyMCE module which is the default WYSIWYG editor in Orchard CMS 1.8.1
 
