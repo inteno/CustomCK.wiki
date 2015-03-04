@@ -1,1 +1,1 @@
-Installation can be done via the Orchard Gallery. Just deactivate the standard TinyMCE module after installing CustomCK.
+The installation can be done via the Orchard Gallery. Just deactivate the standard TinyMCE module after installing CustomCK.
