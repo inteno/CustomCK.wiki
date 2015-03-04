@@ -1,1 +1,1 @@
-#REDIRECT [["Introduction"]]
+[[Introduction]]
