@@ -6,22 +6,3 @@ We took the CKEditor '''medialibrary''' plugin from LuDC.CKEditor and the basic 
 
 The configuration is different. It is simpler for a developer to adapt the CKEditor completely on the needs of a customer. The LuDCK.CKEditor basically offers a configuration for the toolbar and a few other options. CustomCK loads the whole configuration from a string. This string can contain anything CKEditor allows to define.
 CKEditor version independent: The configuration string is a consistent configuration method also for future CKEditor releases. You can adapt the configuration string with the help of the CKEditor configuration on your own.
-
-=== CKEditor Configuration String ===
-The whole configuration is stored in a single string. The configuration string will be injected into the curly brackets of the second parameter: 
-<code>
-CKEDITOR.replace("Body_Text", {CONFIGURATN_STRING});
-</code>
-
-You can directly use the CKEditor page to lookup configurations: http://docs.ckeditor.com/#!/api/CKEDITOR.config
-
-=== CKEditor Build Customization ===
-The CKEditor build is already customized. I highly encourage you to modify the existing build here according to your own needs: http://ckeditor.com/builder/d120567ef72c9c57f16520d3cb093689
-
-==== Replace the ckeditor Folder ====
-
-CustomCK contains two folders:
-# Scripts/ckeditor: optimized build
-# Scripts/cksource: just for reference
-
-In order to replace the CKEditor build you just need to keep the medialibrary plugin from ckeditor/plugins/medialibrary. Beside from that medialibrary plugin there is nothing special about the ckeditor folder.
