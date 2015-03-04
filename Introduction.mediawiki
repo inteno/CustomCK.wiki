@@ -4,4 +4,5 @@ This module is based on LUDC.CKEditor (http://gallery.orchardproject.net/List/Mo
 
 We took the CKEditor medialibrary plugin from LuDC.CKEditor and the basic structure of the module.
 
+== Complete free configuration of CKEditor ==
 The configuration is different. It is simpler for a developer to adapt the CKEditor completely on the needs of a customer. The LuDCK.CKEditor basically offers a configuration for the toolbar and a few other options. CustomCK loads the whole configuration from a string. This string can contain anything CKEditor allows to define. CKEditor version independent: The configuration string is a consistent configuration method also for future CKEditor releases. You can adapt the configuration string with the help of the CKEditor configuration on your own.
