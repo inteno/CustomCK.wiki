@@ -6,7 +6,7 @@ We took the CKEditor medialibrary plugin from LuDC.CKEditor and the basic struct
 
 === Yet Another CKEditor Module for Orchard CMS? ===
 
-There was more than one Orchard CMS module providing CKEditor support in the past. Unfortunately non of them is actively maintained. 
+There was more than one Orchard CMS module for CKEditor in the past. Unfortunately non of them is still actively maintained today.
 
 This is why we decided to create a very simple module and host it on GitHub. We hope that we get contributions by the community. 
 
