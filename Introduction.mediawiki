@@ -49,8 +49,7 @@ If you want to allow "extra" HTML code, there is still a easy way to enable it g
 # CKEditor Development Docs: http://docs.ckeditor.com/#!/guide/dev_configuration
 # extraAllowedContent: http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-extraAllowedContent
 # Rule Format (Object/String): http://docs.ckeditor.com/#!/guide/dev_allowed_content_rules
-
-
+# CKEditor Homepage: http://ckeditor.com/
 
 === Complete Custom Configuration of CKEditor ===
 
