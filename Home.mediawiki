@@ -1,4 +1,4 @@
-== CustomCK Module for Orchard CMS ==
+== Introduction: CustomCK Module for Orchard CMS ==
 
 This module is based on LUDC.CKEditor (http://gallery.orchardproject.net/List/Modules/Orchard.Module.LuDC.CKEditor).
 
