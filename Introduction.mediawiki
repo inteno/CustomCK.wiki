@@ -1,11 +1,11 @@
-
-[[https://github.com/inteno/WikiImages/raw/master/CustomCK/customckview1.png]]
-
 === Introduction ===
 
 This module is based on LUDC.CKEditor (http://gallery.orchardproject.net/List/Modules/Orchard.Module.LuDC.CKEditor).
 
 We took the CKEditor medialibrary plugin from LuDC.CKEditor and the basic structure of the module.
+
+Screenshot of CustomCK in Orchard CMS:
+[[https://github.com/inteno/WikiImages/raw/master/CustomCK/customckview1.png]]
 
 === Yet Another CKEditor Module for Orchard CMS? ===
 
