@@ -34,9 +34,12 @@ This is the default behaviour. We recommend to rely on this default behaviour.
 If you want to allow "extra" HTML code, there is still a easy way to enable it globally with the extraAllowedContent parameter.
 
 === More Information ===
-# extraAllowedContent: http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-extraAllowedContent
-# Advanced Content Filter (ACF): http://docs.ckeditor.com/#!/guide/dev_acf
+# Advanced Content Filter (ACF) 2: http://docs.ckeditor.com/#!/guide/dev_acf
+# Advanced Content Filter (ACF) 1: http://docs.ckeditor.com/#!/guide/dev_advanced_content_filter
 # CKEditor Development Docs: http://docs.ckeditor.com/#!/guide/dev_configuration
+# extraAllowedContent: http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-extraAllowedContent
+
+
 
 === Complete Custom Configuration of CKEditor ===
 
