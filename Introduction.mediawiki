@@ -20,7 +20,7 @@ This is why we decided to create a very simple module and host it on GitHub. We 
 
 We do not actively manage the configuration parameters of CKEditor itself. Instead we let the developer/administrator define the configuration completely as a JavaScript object. So you are free to use another version of CKEditor just by replacing a folder and then adapt the configuration string on your own needs according to the official CKEditor documentation. 
 
-[[CKEditor Build Customization]]
+Read here how to get your own CKEditor build: [[CKEditor Build Customization]]
 
 === TinyMCE ===
 
