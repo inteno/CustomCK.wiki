@@ -68,7 +68,7 @@ If you want to allow "extra" HTML code, there is still a easy way to enable it g
 
 === Complete Custom Configuration of CKEditor ===
 
-The configuration in CustomCK is different is different from LuDCK.CKEditor:
+The configuration in CustomCK is from LuDCK.CKEditor:
 
 It is simpler for a developer to adapt the CKEditor completely on the needs of a customer. The LuDCK.CKEditor basically offers a configuration for the toolbar and a few other options. 
 
