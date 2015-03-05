@@ -13,15 +13,17 @@ The default configuration string needs to be customized. Here is a list of optio
 It has some advantages to organise the toolbar in groups. Please see the documentation:<br />
 [[Toolbar Groups|http://docs.ckeditor.com/#!/guide/dev_toolbar-section-toolbar-groups-configuration]], [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-toolbarGroups]]
 
-removeButtons: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removeButtons]]
+'''removeButtons'''<br />
+[[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removeButtons]]
 
-removeDialogTabs: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removeDialogTabs]]
+'''removeDialogTabs'''<br />
+[[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removeDialogTabs]]
 
-language: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-language]], [[Setting Editor User Interface Language|http://docs.ckeditor.com/#!/guide/dev_uilanguage]]<br />Please select the required languages in your custom build: [[CKEditor Build Customization]]
+'''language'''<br /> [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-language]], [[Setting Editor User Interface Language|http://docs.ckeditor.com/#!/guide/dev_uilanguage]]<br />Please select the required languages in your custom build: [[CKEditor Build Customization]]
 
-entities: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-entities]]
+'''entities'''<br /> [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-entities]]
 
-forcePasteAsPlainText: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-forcePasteAsPlainText]]
+'''forcePasteAsPlainText'''<br /> [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-forcePasteAsPlainText]]
 
 removePlugins: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removePlugins]]
 
