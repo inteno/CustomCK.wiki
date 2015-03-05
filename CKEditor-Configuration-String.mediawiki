@@ -7,7 +7,7 @@ You can directly use the CKEditor page to lookup configurations: http://docs.cke
 
 == The Default Configuration String ==
 
-<pre>
+
 [toolbarGroups|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-toolbarGroups]: [
     { name: 'styles' },
     { name: 'basicstyles', groups: ['basicstyles', 'cleanup'] },
@@ -36,4 +36,3 @@ codemirror: {
 },
 format_tags: 'p;h1;h2;h3;h4',
 extraPlugins: 'medialibrary'
-</pre>
