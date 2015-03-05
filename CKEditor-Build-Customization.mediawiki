@@ -9,7 +9,7 @@ CustomCK contains two folders:
 
 In order to replace the CKEditor build you just need to keep the medialibrary plugin from ckeditor/plugins/medialibrary. Beside from that medialibrary plugin there is nothing special about the ckeditor folder that is needed for your own build.
 
-==== Custom CKEditor Plugins (Optional) ==
+==== Custom CKEditor Plugins (Optional) ===
 
 For our use case we wrote two additional CKEditor plugins.
 We included them in the repository as well, because it shows how you can customize CKEditor even more. You may use them as a reference or base for your own CKEditor plugins.
