@@ -39,6 +39,8 @@ Maybe this issue will be addressed in newer version. But anyway some people pref
 
 CKEditor makes it very easy to switch between WYSIWYG mode and Source mode. The build used in this module also includes the Codemirror Plugin for CKEditor. It really makes source code editing a lot easier with syntax highlighting and auto completion.
 
+[[https://github.com/inteno/WikiImages/blob/master/codemirror.png]]
+
 === CKEditor Content Filter ===
 Recent versions of CKEditor have a very sophisticated content filtering approach. It is called "Advanced Content Filter". 
 
