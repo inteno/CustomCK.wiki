@@ -52,7 +52,7 @@ toolbarGroups: [
     { name: 'about' },
 ],
 removeButtons: 'Underline,Subscript,Superscript',
-removeDialogTabs: 'image:advanced,link:advanced',
+removeDialogTabs: 'image:advanced;link:advanced',
 language: 'de',
 entities: false,
 forcePasteAsPlainText: true,
