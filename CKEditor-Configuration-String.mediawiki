@@ -13,7 +13,7 @@ The default configuration string needs to be customized. Here is a list of optio
 # removeButtons: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removeButtons]]
 # removeDialogTabs: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removeDialogTabs]]
 # language: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-language]], [[Setting Editor User Interface Language|http://docs.ckeditor.com/#!/guide/dev_uilanguage]]<br />Please select the required languages in your custom build: [[CKEditor Build Customization]]
-# entities: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-entities]]
+# entities: [[http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-entities|API]]
 # forcePasteAsPlainText: [[http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-forcePasteAsPlainText|API]]
 # removePlugins: [[http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removePlugins|API]]
 # scayt_autoStartup:
