@@ -8,7 +8,7 @@ You can directly use the CKEditor page to lookup configurations: http://docs.cke
 == The Default Configuration String ==
 
 
-[toolbarGroups|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-toolbarGroups]: [
+[[toolbarGroups|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-toolbarGroups]]: [
     { name: 'styles' },
     { name: 'basicstyles', groups: ['basicstyles', 'cleanup'] },
     { name: 'tools' },
