@@ -27,7 +27,7 @@ Read here how to get your own CKEditor build: [[CKEditor Build Customization]]
 
 === TinyMCE ===
 
-The default TinyMCE plugin which is the default in Orchard 1.8.1 had this issues in our scenario:
+The default TinyMCE plugin which is the default in Orchard 1.8.1 had these issues in our scenario:
 # No configuration available in the settings page
 # When we copied from one TinyMCE instance to another instance, the produced HTML code was bad (some additional font styles were injected)
 
