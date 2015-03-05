@@ -12,7 +12,7 @@ The default configuration string needs to be customized. Here is a list of optio
 # toolbarGroups: [[Toolbar Groups|http://docs.ckeditor.com/#!/guide/dev_toolbar-section-toolbar-groups-configuration]], [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-toolbarGroups]]
 # removeButtons: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removeButtons]]
 # removeDialogTabs: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removeDialogTabs]]
-# language:
+# language: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-language]],
 # entities:
 # forcePasteAsPlainText:
 # removePlugins:
