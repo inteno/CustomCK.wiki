@@ -7,8 +7,7 @@ You can directly use the CKEditor page to lookup configurations: http://docs.cke
 
 == The Default Configuration String ==
 
-
-[[toolbarGroups|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-toolbarGroups]]<pre>: [
+toolbarGroups: [
     { name: 'styles' },
     { name: 'basicstyles', groups: ['basicstyles', 'cleanup'] },
     { name: 'tools' },
@@ -22,7 +21,7 @@ You can directly use the CKEditor page to lookup configurations: http://docs.cke
     { name: 'colors' },
     { name: 'clipboard', groups: ['clipboard', 'undo'] },
     { name: 'about' },
-],</pre>
+],
 removeButtons: 'Underline,Subscript,Superscript',
 removeDialogTabs: 'image:advanced,link:advanced',
 language: 'de',
