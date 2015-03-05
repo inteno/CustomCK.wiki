@@ -35,6 +35,10 @@ The default TinyMCE plugin which is the default in Orchard 1.8.1 had this issues
 
 Maybe this issue will be addressed in newer version. But anyway some people prefer CKEditor over TinyMCE. 
 
+==== CodeMirror ===
+
+CKEditor makes it very easy to switch between WYSIWYG mode and Source mode. The build used in this module also includes the Codemirror Plugin for CKEditor. It really makes source code editing a lot easier with syntax highlighting and auto completion.
+
 === CKEditor Content Filter ===
 Recent versions of CKEditor have a very sophisticated content filtering approach. It is called "Advanced Content Filter". 
 
