@@ -23,6 +23,7 @@ The default configuration string needs to be customized. Here is a list of optio
 # extraPlugins:
 <pre>
 
+=== Code Listing of the Default Configuration String ==
 toolbarGroups: [
     { name: 'styles' },
     { name: 'basicstyles', groups: ['basicstyles', 'cleanup'] },
