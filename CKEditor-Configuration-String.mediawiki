@@ -43,7 +43,7 @@ extraPlugins: 'medialibrary'
 
 === List of Options Used in the Default Configuration ===
 
-# toolbarGroups: [[API documentation|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-toolbarGroups]]
+# toolbarGroups: [[Toolbar Groups|http://docs.ckeditor.com/#!/guide/dev_toolbar-section-toolbar-groups-configuration]], [[API documentation|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-toolbarGroups]]
 # removeButtons
 # removeDialogTabs
 # language
