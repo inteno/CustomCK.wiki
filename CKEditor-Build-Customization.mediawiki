@@ -14,5 +14,5 @@ In order to replace the CKEditor build you just need to keep the medialibrary pl
 For our use case we wrote two additional CKEditor plugins.
 We included them in the repository as well, because it shows how you can customize CKEditor even more. You may use them as a reference or base for your own CKEditor plugins.
 
-# Scripts/ckeditor/plugins/customckhtml:
-#  Scripts/ckeditor/plugins/customentities:
+# Scripts/ckeditor/plugins/customckhtml: Adds some buttons to the toolbar to insert some special HTML code required in our use case. The plugins also add the required rules for the Advanced Content Filter.
+#  Scripts/ckeditor/plugins/customentities: Named entities can produce error messages when validating XML. For our very specific use case, we took the original CKEditor entities source and modified it to produce decimal entities.
