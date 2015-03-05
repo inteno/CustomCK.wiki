@@ -17,10 +17,10 @@ The default configuration string needs to be customized. Here is a list of optio
 # forcePasteAsPlainText: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-forcePasteAsPlainText]]
 # removePlugins: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removePlugins]]
 # scayt_autoStartup: [[Spellchecker (SCAYT)|http://docs.ckeditor.com/#!/guide/dev_howtos_scayt] [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_autoStartup]]
-# scayt_sLang: [[API|
-# codemirror:
-# format_tags:
-# extraPlugins:
+# scayt_sLang: [[Spellchecker (SCAYT)|http://docs.ckeditor.com/#!/guide/dev_howtos_scayt] [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_sLang]]
+# codemirror: [[Plugin Page|http://ckeditor.com/addon/codemirror]]
+# format_tags: [[http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-format_tags]]
+# extraPlugins: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-extraPlugins]]<br />medialibrary is required here in order to select pictures from Orchard. 
 
 
 === Code Listing of the Default Configuration String ===
