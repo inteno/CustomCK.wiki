@@ -6,7 +6,7 @@ CKEDITOR.replace("Body_Text", {CONFIGURATN_STRING});
 You can directly use the CKEditor page to lookup configurations: http://docs.ckeditor.com/#!/api/CKEDITOR.config
 
 == The Default Configuration String ==
-
+<code>
 toolbarGroups: [
     { name: 'styles' },
     { name: 'basicstyles', groups: ['basicstyles', 'cleanup'] },
@@ -35,3 +35,4 @@ codemirror: {
 },
 format_tags: 'p;h1;h2;h3;h4',
 extraPlugins: 'medialibrary'
+</code>
