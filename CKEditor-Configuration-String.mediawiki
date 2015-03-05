@@ -5,7 +5,7 @@ CKEDITOR.replace("Body_Text", {CONFIGURATN_STRING});
 
 You can directly use the CKEditor page to lookup configurations: http://docs.ckeditor.com/#!/api/CKEDITOR.config
 
-== The Default Configuration String ==
+=== The Default Configuration String ===
 
 The default configuration string needs to be customized.
 See the list further down in order to get the description of the properties used in the default configuration.
