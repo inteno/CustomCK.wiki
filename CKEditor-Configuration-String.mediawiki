@@ -32,7 +32,7 @@ It has some advantages to organise the toolbar in groups. Please see the documen
 
 '''format_tags:'''  [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-format_tags]]
 
-'''extraPlugins:''' Any custom ckeditor plugin that is not included in the build itself, needs to be listed here. <br />medialibrary is required here in order to select pictures from Orchard. [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-extraPlugins]]
+'''extraPlugins:''' Any custom ckeditor plugin that is not included in the build itself, needs to be listed here. medialibrary is required here in order to select pictures from Orchard. [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-extraPlugins]]
 
 === Code Listing of the Default Configuration String ===
 <pre>
