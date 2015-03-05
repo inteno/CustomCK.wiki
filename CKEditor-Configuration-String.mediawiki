@@ -16,7 +16,7 @@ The default configuration string needs to be customized. Here is a list of optio
 # entities: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-entities]]
 # forcePasteAsPlainText: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-forcePasteAsPlainText]]
 # removePlugins: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removePlugins]]
-# scayt_autoStartup: [[Spellchecker and Spell Check As You Type (SCAYT)|http://docs.ckeditor.com/#!/guide/dev_howtos_scayt]][[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_autoStartup]]
+# scayt_autoStartup: [[Spellchecker (SCAYT)|http://docs.ckeditor.com/#!/guide/dev_howtos_scayt]][[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_autoStartup]]
 # scayt_sLang: [[API|
 # codemirror:
 # format_tags:
