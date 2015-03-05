@@ -9,7 +9,7 @@ You can directly use the CKEditor page to lookup configurations: http://docs.cke
 
 The default configuration string needs to be customized. Here is a list of options we use in the default configuration string as a starting point. For each configuration parameter you see the interesting links to the official CKEditor documention.
 
-# toolbarGroups: It has some advantages to organise the toolbar in groups. Please see the documention:[[Toolbar Groups|http://docs.ckeditor.com/#!/guide/dev_toolbar-section-toolbar-groups-configuration]], [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-toolbarGroups]]
+# toolbarGroups: It has some advantages to organise the toolbar in groups. Please see the documention:<br />[[Toolbar Groups|http://docs.ckeditor.com/#!/guide/dev_toolbar-section-toolbar-groups-configuration]], [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-toolbarGroups]]
 # removeButtons: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removeButtons]]
 # removeDialogTabs: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removeDialogTabs]]
 # language: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-language]], [[Setting Editor User Interface Language|http://docs.ckeditor.com/#!/guide/dev_uilanguage]]<br />Please select the required languages in your custom build: [[CKEditor Build Customization]]
