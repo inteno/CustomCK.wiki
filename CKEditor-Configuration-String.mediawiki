@@ -25,17 +25,17 @@ It has some advantages to organise the toolbar in groups. Please see the documen
 
 '''forcePasteAsPlainText'''<br /> [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-forcePasteAsPlainText]]
 
-removePlugins: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removePlugins]]
+'''removePlugins'''<br /> [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removePlugins]]
 
-scayt_autoStartup: [[Spellchecker (SCAYT)|http://docs.ckeditor.com/#!/guide/dev_howtos_scayt] [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_autoStartup]]
+'''scayt_autoStartup'''<br /> [[Spellchecker (SCAYT)|http://docs.ckeditor.com/#!/guide/dev_howtos_scayt] [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_autoStartup]]
 
-scayt_sLang: [[Spellchecker (SCAYT)|http://docs.ckeditor.com/#!/guide/dev_howtos_scayt] [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_sLang]]
+'''scayt_sLang'''<br /> [[Spellchecker (SCAYT)|http://docs.ckeditor.com/#!/guide/dev_howtos_scayt] [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_sLang]]
 
-codemirror: [[Plugin Page|http://ckeditor.com/addon/codemirror]]
+'''codemirror'''<br /> [[Plugin Page|http://ckeditor.com/addon/codemirror]]
 
-format_tags: [[http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-format_tags]]
+'''format_tags'''<br /> [[http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-format_tags]]
 
-extraPlugins: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-extraPlugins]]<br />medialibrary is required here in order to select pictures from Orchard. 
+'''extraPlugins'''<br /> [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-extraPlugins]]<br />medialibrary is required here in order to select pictures from Orchard. 
 
 === Code Listing of the Default Configuration String ===
 <pre>
