@@ -10,30 +10,29 @@ You can directly use the CKEditor page to lookup configurations: http://docs.cke
 The default configuration string needs to be customized. Here is a list of options we use in the default configuration string as a starting point. For each configuration parameter you see the interesting links to the official CKEditor documention.
 
 '''toolbarGroups:'''
-It has some advantages to organise the toolbar in groups. Please see the documentation:<br />
-[[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-toolbarGroups]], [[Toolbar Groups|http://docs.ckeditor.com/#!/guide/dev_toolbar-section-toolbar-groups-configuration]]
+It has some advantages to organise the toolbar in groups. Please see the documentation: [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-toolbarGroups]], [[Toolbar Groups|http://docs.ckeditor.com/#!/guide/dev_toolbar-section-toolbar-groups-configuration]]
 
 '''removeButtons:''' [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removeButtons]]
 
-'''removeDialogTabs''' [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removeDialogTabs]]
+'''removeDialogTabs:''' [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removeDialogTabs]]
 
-'''language'''<br /> [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-language]], [[Setting Editor User Interface Language|http://docs.ckeditor.com/#!/guide/dev_uilanguage]]<br />Please select the required languages in your custom build: [[CKEditor Build Customization]]
+'''language:''' [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-language]], [[Setting Editor User Interface Language|http://docs.ckeditor.com/#!/guide/dev_uilanguage]]<br />Please select the required languages in your custom build: [[CKEditor Build Customization]]
 
-'''entities'''<br /> [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-entities]]
+'''entities:''' [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-entities]]
 
-'''forcePasteAsPlainText'''<br /> [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-forcePasteAsPlainText]]
+'''forcePasteAsPlainText:''' [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-forcePasteAsPlainText]]
 
-'''removePlugins'''<br /> [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removePlugins]]
+'''removePlugins:''' [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-removePlugins]]
 
-'''scayt_autoStartup'''<br /> [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_autoStartup]], [[Spellchecker (SCAYT)|http://docs.ckeditor.com/#!/guide/dev_howtos_scayt] [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_autoStartup]]
+'''scayt_autoStartup:''' [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_autoStartup]], [[Spellchecker (SCAYT)|http://docs.ckeditor.com/#!/guide/dev_howtos_scayt] [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_autoStartup]]
 
-'''scayt_sLang'''<br /> [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_sLang]], [[Spellchecker (SCAYT)|http://docs.ckeditor.com/#!/guide/dev_howtos_scayt] [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_sLang]]
+'''scayt_sLang:''' [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_sLang]], [[Spellchecker (SCAYT)|http://docs.ckeditor.com/#!/guide/dev_howtos_scayt] [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_sLang]]
 
-'''codemirror'''<br /> [[Plugin Page|http://ckeditor.com/addon/codemirror]]
+'''codemirror:''' [[Plugin Page|http://ckeditor.com/addon/codemirror]]
 
-'''format_tags'''<br /> [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-format_tags]]
+'''format_tags:'''  [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-format_tags]]
 
-'''extraPlugins'''<br /> Any custom ckeditor plugin that is not included in the build itself, needs to be listed here. <br />medialibrary is required here in order to select pictures from Orchard. <br />[[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-extraPlugins]]
+'''extraPlugins:''' Any custom ckeditor plugin that is not included in the build itself, needs to be listed here. <br />medialibrary is required here in order to select pictures from Orchard. <br />[[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-extraPlugins]]
 
 === Code Listing of the Default Configuration String ===
 <pre>
