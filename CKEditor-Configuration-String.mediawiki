@@ -21,10 +21,10 @@ The default configuration string needs to be customized. Here is a list of optio
 # codemirror:
 # format_tags:
 # extraPlugins:
-<pre>
+
 
 === Code Listing of the Default Configuration String ===
-
+<pre>
 toolbarGroups: [
     { name: 'styles' },
     { name: 'basicstyles', groups: ['basicstyles', 'cleanup'] },
