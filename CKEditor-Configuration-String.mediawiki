@@ -29,7 +29,7 @@ It has some advantages to organise the toolbar in groups. Please see the documen
 
 '''scayt_autoStartup'''<br /> [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_autoStartup]], [[Spellchecker (SCAYT)|http://docs.ckeditor.com/#!/guide/dev_howtos_scayt] [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_autoStartup]]
 
-'''scayt_sLang'''<br /> [[Spellchecker (SCAYT)|http://docs.ckeditor.com/#!/guide/dev_howtos_scayt] [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_sLang]]
+'''scayt_sLang'''<br /> [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_sLang]], [[Spellchecker (SCAYT)|http://docs.ckeditor.com/#!/guide/dev_howtos_scayt] [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-scayt_sLang]]
 
 '''codemirror'''<br /> [[Plugin Page|http://ckeditor.com/addon/codemirror]]
 
