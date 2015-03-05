@@ -44,14 +44,14 @@ extraPlugins: 'medialibrary'
 === List of Options Used in the Default Configuration ===
 
 # toolbarGroups: [[Toolbar Groups|http://docs.ckeditor.com/#!/guide/dev_toolbar-section-toolbar-groups-configuration]], [[API documentation|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-toolbarGroups]]
-# removeButtons
-# removeDialogTabs
-# language
-# entities
-# forcePasteAsPlainText
-# removePlugins
-# scayt_autoStartup
-# scayt_sLang
-# codemirror
-# format_tags
-# extraPlugins
+# removeButtons:
+# removeDialogTabs:
+# language:
+# entities:
+# forcePasteAsPlainText:
+# removePlugins:
+# scayt_autoStartup:
+# scayt_sLang:
+# codemirror:
+# format_tags:
+# extraPlugins:
