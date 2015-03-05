@@ -6,9 +6,8 @@ CKEDITOR.replace("Body_Text", {CONFIGURATN_STRING});
 You can directly use the CKEditor page to lookup configurations: http://docs.ckeditor.com/#!/api/CKEDITOR.config
 
 == The Default Configuration String ==
-<code>
+<pre>
 toolbarGroups: [
-
     { name: 'styles' },
     { name: 'basicstyles', groups: ['basicstyles', 'cleanup'] },
     { name: 'tools' },
@@ -36,4 +35,18 @@ codemirror: {
 },
 format_tags: 'p;h1;h2;h3;h4',
 extraPlugins: 'medialibrary'
-</code>
+</pre>
+
+
+# toolbarGroups
+# emoveButtons: 'Underline,Subscript,Superscript',
+# removeDialogTabs: 'image:advanced,link:advanced',
+# language: 'de',
+# entities: false,
+# forcePasteAsPlainText: true,
+# removePlugins: 'specialchar',
+# scayt_autoStartup: true,
+# scayt_sLang: 'de_DE',
+# codemirror
+# format_tags: 'p;h1;h2;h3;h4',
+# extraPlugins: 'medialibrary'
