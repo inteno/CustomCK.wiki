@@ -45,6 +45,8 @@ Official CodeMirror page: http://codemirror.net/
 
 CodeMirror Plugin for CKEditor page: http://ckeditor.com/addon/codemirror
 
+GitHub: https://github.com/w8tcha/CKEditor-CodeMirror-Plugin
+
 === CKEditor Content Filter ===
 Recent versions of CKEditor have a very sophisticated content filtering approach. It is called "Advanced Content Filter". 
 
