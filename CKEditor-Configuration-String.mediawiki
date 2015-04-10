@@ -71,3 +71,25 @@ format_tags: 'p;h1;h2;h3;h4',
 extraPlugins: 'medialibrary'
 </pre>
 
+== Code Listing for Disallowed Rules (Optional) ===
+<pre>
+disallowedContent: {
+    table: {
+            match: function (el) {
+                if (el.attributes.style) {
+                   return true;
+                }
+            }
+    },
+    img: {
+            match: function (el) {
+                if (el.attributes.src) {
+                    if (el.attributes.src.indexOf("file://") === 0) {
+                        return true;
+                    }
+                }
+            }
+    }
+}
+
+</pre>
