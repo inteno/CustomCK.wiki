@@ -75,20 +75,20 @@ extraPlugins: 'medialibrary'
 <pre>
 disallowedContent: {
     table: {
-            match: function (el) {
-                if (el.attributes.style) {
-                   return true;
-                }
-            }
+		match: function (el) {
+			if (el.attributes.style) {
+			return true;
+			}
+		}
     },
     img: {
-            match: function (el) {
-                if (el.attributes.src) {
-                    if (el.attributes.src.indexOf("file://") === 0) {
-                        return true;
-                    }
+        match: function (el) {
+            if (el.attributes.src) {
+                if (el.attributes.src.indexOf("file://") === 0) {
+                    return true;
                 }
             }
+        }
     }
 }
 
