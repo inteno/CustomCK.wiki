@@ -35,7 +35,7 @@ It has some advantages to organise the toolbar in groups. Please see the documen
 '''extraPlugins:''' Any custom ckeditor plugin that is not included in the build itself, needs to be listed here. medialibrary is required here in order to select pictures from Orchard. [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.config-cfg-extraPlugins]]
 
 
-'''disallowedContent:''' Disallow specific things. For example you could disable the style attribute for the table. If you disable the style attribute, the table plugin will hide width and height textbox in the plugin's dialogue automatically. [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.filter.disallowedContentRules]],
+'''disallowedContent:''' Disallow specific things. For example you could disable the style attribute for the table. If you disable the style attribute, the table plugin will hide automatically the width and height textboxes in the plugin's dialogue. [[API|http://docs.ckeditor.com/#!/api/CKEDITOR.filter.disallowedContentRules]],
 [[Disallowed Content|http://docs.ckeditor.com/#!/guide/dev_disallowed_content]]
 
 
